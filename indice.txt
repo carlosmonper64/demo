@@ -1,2 +1,2 @@
-- Desarrollo
-- Test unitarios
+- Revisión de código
+- Test manual
